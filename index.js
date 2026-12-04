@@ -24,7 +24,7 @@ const CONFIG = {
 
 // ============ PRODUTOS (edite aqui) ============
 const ITENS = [
-  { id: 'espada', emoji: '🔥', nome: 'Espada de Fogo',      preco: 4.90, desc: 'Ataques causam queimadura.' },
+  { id: 'espada', emoji: '🔥', nome: 'Espada de Fogo',      preco: 1.90, desc: 'Ataques causam queimadura.' },
   { id: 'cajado', emoji: '❄️', nome: 'Cajado de Gelo',      preco: 6.90, desc: 'Congela inimigos por 3s.' },
   { id: 'pocao',  emoji: '⚡', nome: 'Poção de Velocidade', preco: 2.50, desc: 'Dobra a velocidade por 10 min.' },
   { id: 'asas',   emoji: '🪽', nome: 'Asas Celestiais',     preco: 9.90, desc: 'Permite planar pelo mapa.' },
